@@ -25,7 +25,8 @@ This section specifies the default way to stylize a node in the event that the n
 
 | Name     | Description                                                                |                          	
 |----------|----------------------------------------------------------------------------|
-| Color    | Color of the header before the `Inactive Dim Level` property is applied.   |                                                                                                                    | Icon     | Icon to display on the header.                                             |
+| Color    | Color of the header before the `Inactive Dim Level` property is applied.   |                                                                                                                      
+| Icon     | Icon to display on the header.                                             |
 
 # Main Nodes
 
