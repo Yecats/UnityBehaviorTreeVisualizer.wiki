@@ -5,4 +5,4 @@ Behavior Trees are a fantastic way to write modular AI that can scale in complex
 1. [The debugger view]()
 2. [Configuring the settings](Configuring-the-Settings)
 3. [Standard Behavior Tree Nodes](Standard-Behavior-Tree-Nodes)
-4. [Debugging: Error Messages](Debugging:-Error-Messages)
+4. [Debugging: Error Messages](Debugging-Error-Messages)
