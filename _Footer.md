@@ -1,0 +1,1 @@
+Behavior Tool Debugger was created by [What Up Games, LLC](www.whatupgames.com). It is currently in beta. 
