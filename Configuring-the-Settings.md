@@ -4,7 +4,7 @@ Before configuring the settings, it is useful to understand the order of operati
 
 1. First, each node is checked against the **Overrides** section.
 2. If no **Override** exists, the node is checked against the **Main Nodes** section to see if it's derived type exists.
-3. Finally, if the **Main Nodes** check fails, it is stylized with the settings in **Base Node**.
+3. Finally, if the **Main Nodes** check fails, it is stylized with the settings in **Default Style**.
 
 ![settings-screenshot](https://github.com/Yecats/UnityBehaviorTreeDebugger/blob/main/Wiki/Images/BT_Settings.png)
 
@@ -21,7 +21,7 @@ The general settings are:
 | Failure Icon            	| The icon to show when a node has failed.                                	|
 
 # Default Style
-This section specifies the default way to stylize a node in the event that the node does not have a style that applies via the Overrides and Main Nodes checks. 
+This section specifies the default way to stylize a node if the node does not have a style that applies via the Overrides and Main Nodes checks. 
 
 | Name     | Description                                                                |                          	
 |----------|----------------------------------------------------------------------------|
@@ -29,7 +29,7 @@ This section specifies the default way to stylize a node in the event that the n
 | Icon     | Icon to display on the header.                                             |
 
 # Main Nodes
-Main nodes are high level nodes that leafs derive from. This could be a Decorator, Condition and/or Composite. If an override does not exist then the properties will be taken from here.
+Main nodes are high level nodes that leaf's derive from. This could be a Decorator, Condition and/or Composite. If an override does not exist, then the properties will be taken from here.
 
 | Name          	| Description                                                                                                                                                                                       	|
 |---------------	|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
