@@ -1,8 +1,5 @@
 The following is a list of common error messages that the Behavior Tree Tool may output.
 
-1.  [[Did not find any scripts that reference IBehaviorTree. Are they in a different assembly than Assembly-CSharp?|Did not find any scripts that reference IBehaviorTree. Are they in a different assembly than Assembly-CSharp?]] 
-2.  [[Scanning only works when your game is running|Scanning only works when your game is running]] 
-
 #### Did not find any scripts that reference IBehaviorTree. Are they in a different assembly than Assembly-CSharp?
 There are two reasons that you may encounter this error. The first is that your base node does not implement `IBehaviorTree`, and thus no references can be detected. Make sure you implmenet the interface.
 
