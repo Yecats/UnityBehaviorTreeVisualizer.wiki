@@ -29,5 +29,23 @@ This section specifies the default way to stylize a node in the event that the n
 | Icon     | Icon to display on the header.                                             |
 
 # Main Nodes
+Main nodes are high level nodes that leafs derive from. This could be a Decorator, Condition and/or Composite. If an override does not exist then the properties will be taken from here.
+
+| Name          	| Description                                                                                                                                                                                       	|
+|---------------	|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| Node          	| Node that the style should be applied to.                                                                                                                                      	|
+| Color         	| Color of the header before the `Inactive Dim Level` property is applied.                                                                                                                          	|
+| Icon          	| Icon to display on the header.                                                                                                                                                                    	|
+| Decorator     	| Decorator nodes will be drawn as an icon on the node that they impact. Leave this unchecked if you want to draw the decorator as its own node.                                                   	|
+| Invert Result 	| Inverts the result that is displayed on the UI. If checked, `Success` will be displayed as `Failure` and `Failure` will be displayed as `Success`. Does not impact any behavior tree logic. 	|
 
 # Overrides
+Overrides should be set for any nodes you want to have specific look/feel for.
+
+| Name          	| Description                                                                                                                                                                                       	|
+|---------------	|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
+| Node          	| Node that the style should be applied to.                                                                                                                                                         	|
+| Color         	| Color of the header before the `Inactive Dim Level` property is applied.                                                                                                                          	|
+| Icon          	| Icon to display on the header.                                                                                                                                                                    	|
+| Decorator     	| Decorator nodes will be drawn as an icon on the node that they impact. Leave this unchecked if you want to draw the decorator as its own node.                                                   	|
+| Invert Result 	| Inverts the result that is displayed on the UI. If checked, `Success` will be displayed as `Failure` and `Failure` will be displayed as `Success`. Does not impact any behavior tree logic. 	|
