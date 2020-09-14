@@ -2,9 +2,9 @@ With the Behavior Tree Debugger, you can modify several properties to render you
 
 Before configuring the settings, it is useful to understand the order of operations that the tool performs when deciding how a node should be styled:
 
-1. First, each node is checked against the **Overrides** section.
-2. If no **Override** exists, the node is checked against the **Main Nodes** section to see if it's derived type exists.
-3. Finally, if the **Main Nodes** check fails, it is stylized with the settings in **Default Style**.
+1. First, each node is checked against the **Override Styles** section.
+2. If no **Override** exists, the node is checked against the **Main Node Styles** section to see if it's derived type exists.
+3. Finally, if the **Main Node Styles** check fails, it is stylized with the settings in **Default Style**.
 
 ![settings-screenshot](https://github.com/Yecats/UnityBehaviorTreeDebugger/blob/main/Wiki/Images/BT_Settings.png)
 
@@ -28,7 +28,7 @@ This section specifies the default way to stylize a node if the node does not ha
 | Color    | Color of the header before the `Inactive Dim Level` property is applied.   |                                                                                                                      
 | Icon     | Icon to display on the header.                                             |
 
-# Main Nodes
+# Main Node Styles
 Main nodes are high level nodes that leaf's derive from. This could be a Decorator, Condition and/or Composite. If an override does not exist, then the properties will be taken from here.
 
 | Name          	| Description                                                                                                                                                                                       	|
@@ -39,7 +39,7 @@ Main nodes are high level nodes that leaf's derive from. This could be a Decorat
 | Decorator     	| Decorator nodes will be drawn as an icon on the node that they impact. Leave this unchecked if you want to draw the decorator as its own node.                                                   	|
 | Invert Result 	| Inverts the result that is displayed on the UI. If checked, `Success` will be displayed as `Failure` and `Failure` will be displayed as `Success`. Does not impact any behavior tree logic. 	|
 
-# Overrides
+# Override Styles
 Overrides should be set for any nodes you want to have specific look/feel for.
 
 | Name          	| Description                                                                                                                                                                                       	|
