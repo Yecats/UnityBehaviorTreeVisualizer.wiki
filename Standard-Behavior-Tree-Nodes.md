@@ -1,6 +1,6 @@
 The **Standard Nodes** sample project contains a set of standard behavior tree nodes that can be used for your game. You can import it into your project through Package Manager. 
 
-
+![](https://github.com/Yecats/UnityBehaviorTreeDebugger/blob/main/Wiki/Images/sample_project_import_standard_nodes.png)
 
 Here's what you need to know:
 
