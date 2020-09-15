@@ -1,6 +1,15 @@
-There are 11 composite and decorator nodes that can be used in your game. When creating new nodes, make sure to inherit from `Composite`, `Condition` and `Decorator` when creating new nodes of those types. Action/Leaf nodes can be inherited from `Node` directly.
+The **Standard Nodes** sample project contains a set of standard behavior tree nodes that can be used for your game. You can import it into your project through Package Manager. 
 
-#### General
+
+
+Here's what you need to know:
+
+1. There are 11 specialized composite and decorator nodes 
+2. When creating new nodes, make sure to inherit from `Composite`, `Condition` and `Decorator` when creating new nodes of those types. 
+3. Action/Leaf nodes can be inherited from `Node` directly.
+4. A settings file has been included but needs to be moved to **Behavior Tree Debugger (Beta)\Resources** for the tool to pick it up.
+
+## General
 There are two general node types:
 
 | Name      	| Description                                                                                                                                       	|
@@ -8,7 +17,7 @@ There are two general node types:
 | Node      	| Base class for all node types - Everything should ultimately derive from this.                                                                    	|
 | Condition 	| Base class for all condition node types. Does not do anything special. Exists so that you can stylize all conditions in the debugger tool easily. 	|
 
-#### Composites
+## Composites
 Composites are essentially instructions for your behavior tree on how it should run a group of child nodes. 
 
 | Name                 	| Description                                                                                                                                                                                                         	|
@@ -20,7 +29,7 @@ Composites are essentially instructions for your behavior tree on how it should 
 | Sequence             	| Will continue to run if all children return the status of Running or Success. Return a status code of Failure if any children return status Failure. Returns status code of Success if all children return Success. 	|
 | RandomSequence       	| Shuffles the child nodes the first time the behavior tree is constructed (only once). Executes the same as `Sequence`.                                                                                              	|
 | AlwaysRandomSequence 	| Shuffles the child nodes every time it runs for the first time. Executes the same as `Sequence`.                                                                                                                    	|
-#### Decorators
+## Decorators
 Decorators are a way to alter how an individual node is run. These can range from changing the return status code (`Inverter`) to defining how many times to excute (`Repeater`).
 
 | Name      	| Description                                                                                                 	|
