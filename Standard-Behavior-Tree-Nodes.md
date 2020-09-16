@@ -7,7 +7,7 @@ Here's what you need to know:
 1. There are 11 specialized composite and decorator nodes 
 2. When creating new nodes, make sure to inherit from `Composite`, `Condition` and `Decorator` when creating new nodes of those types. 
 3. Action/Leaf nodes can be inherited from `Node` directly.
-4. A settings file has been included but needs to be moved to **Behavior Tree Debugger (Beta)\Resources** for the tool to pick it up.
+4. Make sure to configure the settings file!
 
 ## General
 There are two general node types:
