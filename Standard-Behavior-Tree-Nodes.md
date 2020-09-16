@@ -4,7 +4,7 @@ The **Standard Nodes** sample project contains a set of standard behavior tree n
 
 Here's what you need to know:
 
-1. There are 11 specialized composite and decorator nodes 
+1. There are 11 specialized composite and decorator nodes.
 2. When creating new nodes, make sure to inherit from `Composite`, `Condition` and `Decorator` when creating new nodes of those types. 
 3. Action/Leaf nodes can be inherited from `Node` directly.
 4. Make sure to configure the settings file!
