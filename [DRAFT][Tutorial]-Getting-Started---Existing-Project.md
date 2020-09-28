@@ -13,9 +13,8 @@ It's recommended that you point Package Manager to the repository, as you will a
 
 The package comes with three optional components that you can install. While none are needed for this tutorial, they may still be useful for you:
 
-1. **Standard Nodes**:
-2. **NPC Behavior Tree - 2020.1**:
-3. **NPC Behavior Tree - 2019.4**:
+1. **Standard Nodes** contains a set of standard behavior tree nodes that can be used for your game such as sequencer, selector, timer, etc. Read more [here](https://github.com/Yecats/UnityBehaviorTreeDebugger/wiki/Standard-Behavior-Tree-Nodes).
+2. **NPC Behavior Tree - 2020.1** and **NPC Behavior Tree - 2019.4** are sample projects that gives an example on how a simple behavior tree can be setup. In the project, an NPC randomly walks to waypoints and searches for items around it to collect. There are two versions of this project for Unity 2019.4 and 2020.1 due to changes in navigation baking - otherwise everything else is the same. Both samples also require the **Standard Nodes** component to be installed.
 
 ## Inherit from NodeBase
 
