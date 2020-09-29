@@ -26,8 +26,6 @@ Generating the graph requires a bit of refactoring so that the Behavior Tree Vis
 ### Steps 1 and 2: Inherit from NodeBase
 Inheriting from NodeBase ensures that anything that the Behavior Tree Visualizer needs to run exists. It also contains the delegate that the tool looks for, which you'll need to trigger on your Node class. 
 
-![](https://github.com/Yecats/UnityBehaviorTreeDebugger/blob/main/Wiki/Images/NodeLayout.png)
-
 Let's take a look at what the class contains:
 
 | Type           	| Name                                 	| Description                                                                                                                                                                                                                                                                                	| Required 	|
@@ -37,6 +35,10 @@ Let's take a look at what the class contains:
 | string         	| Name                                 	| The friendly name of the title bar of the graph node. If not set, the tool will default to the file name.                                                                                                                                                                                  	| No       	|
 | method         	| OnNodeStatusChanged(NodeBase sender) 	| Handles invoking the NodeStatusChangedEventHandler delegate. This should be called every time the `LastNodeStatus` or `StatusReason` properties change.                                                                                                                                    	| Yes      	|
 | string         	| StatusReason                         	| Custom message that you want to display on the graph node.                                                                                                                                                                                                                                 	| No       	|
+
+Here's an example on how the required properties map to a drawn node:
+
+![](https://github.com/Yecats/UnityBehaviorTreeDebugger/blob/main/Wiki/Images/NodeLayout.png)
 
 The [sample projects](https://github.com/Yecats/UnityBehaviorTreeVisualizer/tree/main/com.wug.behaviortreedebugger/Samples~) and [Standard Nodes](https://github.com/Yecats/UnityBehaviorTreeVisualizer/tree/main/com.wug.behaviortreedebugger/Samples~/Standard%20Nodes) scripts contain several examples of implementation. For ease, here's one of the scripts, [SetNavigationActivityTo](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreedebugger/Samples~/NPC%20Sample%202020.1/Scripts/BehaviorTree/Custom/Actions/SetNavigationActivityTo.cs):
 
