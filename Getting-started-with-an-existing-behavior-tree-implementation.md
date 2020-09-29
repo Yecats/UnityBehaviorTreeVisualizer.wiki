@@ -36,7 +36,7 @@ Let's take a look at what the class contains:
 | method         	| OnNodeStatusChanged(NodeBase sender) 	| Handles invoking the NodeStatusChangedEventHandler delegate. This should be called every time the `LastNodeStatus` or `StatusReason` properties change.                                                                                                                                    	| Yes      	|
 | string         	| StatusReason                         	| Custom message that you want to display on the graph node.                                                                                                                                                                                                                                 	| No       	|
 
-Here's an example on how the required properties map to a drawn node:
+Here's an example on how the properties are reflected on a drawn node:
 
 ![](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/Wiki/Images/NodeLayout.png)
 
