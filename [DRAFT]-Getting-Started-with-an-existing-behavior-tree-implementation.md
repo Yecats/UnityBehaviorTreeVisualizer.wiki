@@ -1,4 +1,4 @@
-This tutorial walks you through an example on how to setup an existing behavior tree to work with the Behavior Tree Visualizer tool.
+This guide provides information on how to setup an existing behavior tree to work with the Behavior Tree Visualizer tool.
 
 ## Install the package
 There are multiple ways that you can install a package through Unity's Package Manager tool. For this project, you can either download the latest releases .zip from the [Releases](https://github.com/Yecats/UnityBehaviorTreeDebugger/releases) tab, or you can point Package Manager directly towards this repository. 
@@ -16,8 +16,15 @@ The package comes with three optional components that you can install. While non
 1. **Standard Nodes** contains a set of standard behavior tree nodes that can be used for your game such as sequencer, selector, timer, etc. Read more [here](https://github.com/Yecats/UnityBehaviorTreeDebugger/wiki/Standard-Behavior-Tree-Nodes).
 2. **NPC Behavior Tree - 2020.1** and **NPC Behavior Tree - 2019.4** are sample projects that gives an example on how a simple behavior tree can be setup. In the project, an NPC randomly walks to waypoints and searches for items around it to collect. There are two versions of this project for Unity 2019.4 and 2020.1 due to changes in navigation baking - otherwise everything else is the same. Both samples also require the **Standard Nodes** component to be installed.
 
-## Generate the graph
-Generating the graph requires a bit of refactoring so that the Behavior Tree Visualizer can detect your behavior trees. Your base Node class must inherit from [NodeBase](https://github.com/Yecats/UnityBehaviorTreeDebugger/blob/main/com.wug.behaviortreedebugger/Runtime/NodeBase.cs). This ensures that anything that the Behavior Tree Visualizer needs to run exists. It also contains the delegate that the tool looks for, which you'll need to trigger on your Node class. Let's take a look at what the class contains:
+## Refactor your project
+Generating the graph requires a bit of refactoring so that the Behavior Tree Visualizer can detect your behavior trees. You must:
+
+1. Have your base class inherit from [NodeBase](https://github.com/Yecats/UnityBehaviorTreeDebugger/blob/main/com.wug.behaviortreedebugger/Runtime/NodeBase.cs).
+2. Adjust all existing behavior scripts to reference the required properties and method (referenced below). 
+3. Update your MonoBehavior to implement the `IBehaviorTree` interface and store a reference to your running behavior tree within the `BehaviorTree` property.
+
+### Steps 1 and 2 - Inherit from NodeBase
+Inheriting from NodeBase ensures that anything that the Behavior Tree Visualizer needs to run exists. It also contains the delegate that the tool looks for, which you'll need to trigger on your Node class. Let's take a look at what the class contains:
 
 | Type           	| Name                                 	| Description                                                                                                                                                                                                                                                                                	| Required 	|
 |----------------	|--------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|----------	|
