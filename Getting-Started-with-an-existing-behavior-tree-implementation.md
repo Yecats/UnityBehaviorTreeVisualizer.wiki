@@ -9,7 +9,7 @@ It's recommended that you point Package Manager to the repository, as you will a
 2. Click on the **+** button and choose **Add Package from git URL**.
 3. Enter the following URL: https://github.com/Yecats/UnityBehaviorTreeDebugger.git?path=/com.wug.behaviortreedebugger
 
-{INSERT GIF}
+![](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/Wiki/Images/packageManager.gif)
 
 The package comes with three optional components that you can install. While none of these are needed for this guide, they may still be useful for you:
 
