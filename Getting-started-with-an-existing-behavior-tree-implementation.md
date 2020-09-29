@@ -1,30 +1,30 @@
 This guide provides information on how to setup an existing behavior tree to work with the Behavior Tree Visualizer tool.
 
 ## Install the package
-There are multiple ways that you can install a package through Unity's Package Manager tool. For this project, you can either download the latest releases .zip from the [Releases](https://github.com/Yecats/UnityBehaviorTreeDebugger/releases) tab, or you can point Package Manager directly towards this repository. 
+There are multiple ways that you can install a package through Unity's Package Manager tool. For this project, you can either download the latest releases .zip from the [Releases](https://github.com/Yecats/UnityBehaviorTreeVisualizer/releases) tab, or you can point Package Manager directly towards this repository. 
 
 It's recommended that you point Package Manager to the repository, as you will automatically be notified of new releases that way. Here's how you can do it:
 
 1. Go to **Window** > **Package Manager**.
 2. Click on the **+** button and choose **Add Package from git URL**.
-3. Enter the following URL: https://github.com/Yecats/UnityBehaviorTreeDebugger.git?path=/com.wug.behaviortreedebugger
+3. Enter the following URL: https://github.com/Yecats/UnityBehaviorTreeVisualizer.git?path=/com.wug.behaviortreevisualizer
 
 ![](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/Wiki/Images/packageManager.gif)
 
 The package comes with three optional components that you can install. While none of these are needed for this guide, they may still be useful for you:
 
-1. **Standard Nodes** contains a set of standard behavior tree nodes that can be used for your game such as sequencer, selector, timer, etc. Read more [here](https://github.com/Yecats/UnityBehaviorTreeDebugger/wiki/Standard-Behavior-Tree-Nodes).
+1. **Standard Nodes** contains a set of standard behavior tree nodes that can be used for your game such as sequencer, selector, timer, etc. Read more [here](https://github.com/Yecats/UnityBehaviorTreeVisualizer/wiki/Standard-Behavior-Tree-Nodes).
 2. **NPC Behavior Tree - 2020.1** and **NPC Behavior Tree - 2019.4** are sample projects that gives an example on how a simple behavior tree can be setup. In the project, an NPC randomly walks to waypoints and searches for items around it to collect. There are two versions of this project for Unity 2019.4 and 2020.1 due to changes in navigation baking - otherwise everything else is the same. Both samples also require the **Standard Nodes** component to be installed.
 
 ## Refactor your project
 Generating the graph requires a bit of refactoring so that the Behavior Tree Visualizer can detect your behavior trees. You must:
 
-1. Have your base class inherit from [NodeBase](https://github.com/Yecats/UnityBehaviorTreeDebugger/blob/main/com.wug.behaviortreedebugger/Runtime/NodeBase.cs).
+1. Have your base class inherit from [NodeBase](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreevisualizer/Runtime/NodeBase.cs).
 2. Adjust all existing behavior scripts to reference the required properties and method (referenced below). 
-3. Update your MonoBehavior script to implement the [IBehaviorTree](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreedebugger/Runtime/IBehaviorTree.cs) interface and store a reference to your running behavior tree within the `BehaviorTree` property.
+3. Update your MonoBehavior script to implement the [IBehaviorTree](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreevisualizer/Runtime/IBehaviorTree.cs) interface and store a reference to your running behavior tree within the `BehaviorTree` property.
 
 ### Steps 1 and 2: Inherit from NodeBase
-Inheriting from NodeBase ensures that anything that the Behavior Tree Visualizer needs to run exists. It also contains the delegate that the tool looks for, which you'll need to trigger on your Node class. 
+Inheriting from NodeBase ensures that anything that the Behavior Tree Visualizer needs to run exists. It also contains the delegate that the tool looks for, which you will need to trigger on your Node class. 
 
 Let's take a look at what the class contains:
 
@@ -38,9 +38,9 @@ Let's take a look at what the class contains:
 
 Here's an example on how the required properties map to a drawn node:
 
-![](https://github.com/Yecats/UnityBehaviorTreeDebugger/blob/main/Wiki/Images/NodeLayout.png)
+![](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/Wiki/Images/NodeLayout.png)
 
-The [sample projects](https://github.com/Yecats/UnityBehaviorTreeVisualizer/tree/main/com.wug.behaviortreedebugger/Samples~) and [Standard Nodes](https://github.com/Yecats/UnityBehaviorTreeVisualizer/tree/main/com.wug.behaviortreedebugger/Samples~/Standard%20Nodes) scripts contain several examples of implementation. For ease, here's one of the scripts, [SetNavigationActivityTo](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreedebugger/Samples~/NPC%20Sample%202020.1/Scripts/BehaviorTree/Custom/Actions/SetNavigationActivityTo.cs):
+The [sample projects](https://github.com/Yecats/UnityBehaviorTreeVisualizer/tree/main/com.wug.behaviortreevisualizer/Samples~) and [Standard Nodes](https://github.com/Yecats/UnityBehaviorTreeVisualizer/tree/main/com.wug.behaviortreevisualizer/Samples~/Standard%20Nodes) scripts contain several examples of implementation. For ease, here is one of the scripts, [SetNavigationActivityTo](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreevisualizer/Samples~/NPC%20Sample%202020.1/Scripts/BehaviorTree/Custom/Actions/SetNavigationActivityTo.cs):
 
 ```csharp
     public class SetNavigationActivityTo : Node
@@ -78,7 +78,7 @@ The [sample projects](https://github.com/Yecats/UnityBehaviorTreeVisualizer/tree
 ``` 
 
 ### Step 3: Implement IBehaviorTree
-When scanning the scene, the Behavior Tree Visualizer tool looks for any references to `IBehaviorTree` and uses reflection to find the `public NodeBase BehaviorTree { get; set; }` property. This means that when you are executing your BehaviorTree, you should reference `BehaviorTree` and not your own variable. Here is a snippet of the implementation of the [NonPlayerCharacter]() class, located in the sample project:
+When scanning the scene, the Behavior Tree Visualizer tool looks for any references to `IBehaviorTree` and uses reflection to find the `public NodeBase BehaviorTree { get; set; }` property. This means that when you are executing your behavior tree, you should reference `BehaviorTree` and not your own variable. Here is a snippet of the implementation of the [NonPlayerCharacter]() class, located in the sample project:
 
 ```csharp
 public class NonPlayerCharacter : MonoBehaviour, IBehaviorTree
