@@ -1,4 +1,4 @@
-With the Behavior Tree Debugger, you can modify several properties to render your tree in a way that you like. These properties range from the icons that are shown, the color of the header, how the nodes and edges are highlighted and more.
+With the Behavior Tree Visualizer, you can modify several properties to render your tree in a way that you like. These properties range from the icons that are shown, the color of the header, how the nodes and edges are highlighted and more.
 
 Before configuring the settings, it is useful to understand the order of operations that the tool performs when deciding how a node should be styled:
 
@@ -6,7 +6,7 @@ Before configuring the settings, it is useful to understand the order of operati
 2. If no **Override** exists, the node is checked against the **Main Node Styles** section to see if it's derived type exists.
 3. Finally, if the **Main Node Styles** check fails, it is stylized with the settings in **Default Style**.
 
-![settings-screenshot](https://github.com/Yecats/UnityBehaviorTreeDebugger/blob/main/Wiki/Images/BT_Settings.png)
+![settings-screenshot](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/Wiki/Images/BT_Settings.png)
 
 # General
 The general settings are:
