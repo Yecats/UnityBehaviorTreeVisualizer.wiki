@@ -18,4 +18,4 @@ Want to contribute a new community node or fix a bug? All community nodes should
 
 
 ## Get Help
-If you encounter an issue with a community node, please reach log an [issue](https://github.com/Yecats/UnityBehaviorTreeVisualizer/issues). 
+If you encounter an issue with a community node, please reach an [issue](https://github.com/Yecats/UnityBehaviorTreeVisualizer/issues). 
