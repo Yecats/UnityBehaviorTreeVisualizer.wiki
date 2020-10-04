@@ -11,7 +11,7 @@ Here's a list of node(s) that are currently included:
 | NavigateToDestination 	| Navigate a game object to a specific location using Unity's Navigation. Behavior will get a SamplePosition within 1 meter of the destination to ensure that the location provided can be navigated. 	|
 
 ## Contribute
-Want to contribute a new community node or fix a bug? You can submit a pull request on the GitHub repository at https://github.com/Yecats/UnityBehaviorTreeVisualizer/. A few things to note:
+Want to contribute a new community node or fix a bug? All community nodes should be in the **com.wug.behaviortreevisualizer\Samples~\Community Nodes** folder. Just submit a pull request with your changes!  A few things to note:
 
 1. All community nodes must build off of the **Standard Nodes** sample project. In other words, if you are creating a new **Decorator**, make sure it inherits from the `Decorator` node. 
 2. Documentation, documentation, documentation! Make sure to add comments to explain what your node is doing, parameters that need to be passed, etc.
