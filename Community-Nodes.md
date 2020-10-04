@@ -1,4 +1,4 @@
-The goal of the Behavior Tree Visualizer tool is to make writing and debugging AI easier for all! To help with this, our hope is to facilitiate a repository of Nodes that interact with various elements of Unity. 
+The goal of the Behavior Tree Visualizer tool is to make writing and debugging AI easier for all! To help with this, our hope is to facilitate a repository of Nodes that interact with various elements of Unity. 
 
 ## Requirements
 The **Community Nodes** sample project requires **Standard Nodes** to run.
@@ -13,7 +13,7 @@ Here's a list of node(s) that are currently included:
 ## Contribute
 Want to contribute a new community node or fix a bug? All community nodes should be in the **com.wug.behaviortreevisualizer\Samples~\Community Nodes** folder. Just submit a pull request with your changes!  A few things to note:
 
-1. All community nodes must build off of the **Standard Nodes** sample project. In other words, if you are creating a new **Decorator**, make sure it inherits from the `Decorator` node. 
+1. All community nodes must build off the **Standard Nodes** sample project. In other words, if you are creating a new **Decorator**, make sure it inherits from the `Decorator` node. 
 2. Documentation, documentation, documentation! Make sure to add comments to explain what your node is doing, parameters that need to be passed, etc.
 
 
