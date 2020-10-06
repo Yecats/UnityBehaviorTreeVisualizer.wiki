@@ -24,7 +24,8 @@ Customizing the Inspector requires an Editor script. Here's how to create one:
 
 1. Within your **Assets folder**, create a new **Editor folder**. This can be located any where, though I like to nest it under my **Scripts** folder, making the path **Assets/Scripts/Editor**. 
 2. Create a new C# script in the Editor folder and call it `YourMonoBehaviorEditor`. With the NPC Sample project I called my script `NonplayerCharacterEditor` because it was customizing `NonPlayerCharacter`. 
-3. Add the following code to the script. Replacing all references to `NonPlayerCharacter` with the actual class name that this editor script will support. Replace the `m_NPC.ForceDrawingOfTree()` with the method that you created earlier.
+3. Add the below code to the script and replace all references to `NonPlayerCharacter` with the actual class name that this editor script will support. 
+4. Replace the `m_NPC.ForceDrawingOfTree()` with the method that you created earlier.
 
 ```csharp
 //Tells Unity which class this editor script is targeting
