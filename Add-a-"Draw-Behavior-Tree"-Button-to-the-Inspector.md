@@ -1,6 +1,6 @@
 This quick guide will walk you through how to add a button on the Inspector window so that you can trigger the drawing of a behavior tree in the tool. To illustrate a 'real world' example, this guide will reference the implementation for the NPC Sample project - specifically the `NonPlayerCharacter` script. You can also skip this guide and look at the [runtime](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreevisualizer/Samples~/NPC%20Sample%202020.1/Scripts/NonPlayerCharacter.cs) and [editor](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreevisualizer/Samples~/NPC%20Sample%202020.1/Scripts/Editor/NonplayerCharacterEditor.cs) scripts for reference.
 
-{INSERT GIF}
+![](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/Wiki/Images/drawTreeExample.gif)
 
 ## Add the method for drawing the Behavior Tree
 Your MonoBehavior class will need a public method that can be called from the Editor script. Add the following C# method to your class:
