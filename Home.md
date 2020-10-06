@@ -9,3 +9,4 @@ Behavior Trees are a fantastic way to write modular AI that can scale in complex
 
 ## Getting Started
 1. [Getting started with an existing behavior tree implementation](Getting-started-with-an-existing-behavior-tree-implementation) 
+2. [Add a "Draw-Behavior-Tree" Button to the Inspector](Add-a-"Draw-Behavior-Tree"-Button-to-the-Inspector)
