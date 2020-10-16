@@ -40,3 +40,4 @@ Decorators are a way to alter how an individual node is run. These can range fro
 | Succeeder 	| Returns `Running` status if running otherwise returns the `Success` status. Never the `failure` status.     	|
 | Timer     	| Run the child node a specified amount of time in seconds.                                                   	|
 | UntilFail 	| Continues to run the child node until the child returns a status of `Failure`.                              	|
+| Delay 	| Executes a timer and then runs the child node once.                          	|
