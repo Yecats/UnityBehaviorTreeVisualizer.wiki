@@ -35,9 +35,9 @@ Decorators are a way to alter how an individual node is run. These can range fro
 | Name      	| Description                                                                                                 	|
 |-----------	|-------------------------------------------------------------------------------------------------------------	|
 | Decorator 	| Base class for all decorator node types. Supports a single child.                                           	|
+| Delay 	| Executes a timer and then runs the child node once.                          	|
 | Inverter  	| Inverts the final result of the node - `Success` will return `Failure` and `Failure` will return `Success`. 	|
 | Repeater  	| Run the child node a specified amount of times before exiting.                                              	|
 | Succeeder 	| Returns `Running` status if running otherwise returns the `Success` status. Never the `failure` status.     	|
 | Timer     	| Run the child node a specified amount of time in seconds.                                                   	|
 | UntilFail 	| Continues to run the child node until the child returns a status of `Failure`.                              	|
-| Delay 	| Executes a timer and then runs the child node once.                          	|
