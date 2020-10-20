@@ -30,14 +30,14 @@ Composites are essentially instructions for your behavior tree on how it should 
 | RandomSequence       	| Shuffles the child nodes the first time the behavior tree is constructed (only once). Executes the same as `Sequence`.                                                                                              	|
 | AlwaysRandomSequence 	| Shuffles the child nodes every time it runs for the first time. Executes the same as `Sequence`.                                                                                                                    	|
 ## Decorators
-Decorators are a way to alter how an individual node is run. These can range from changing the return status code (`Inverter`) to defining how many times to excute (`Repeater`).
+Decorators are a way to alter how an individual node is run. These can range from changing the return status code (`Inverter`) to defining how many times to execute (`Repeater`).
 
 | Name      	| Description                                                                                                 	|
 |-----------	|-------------------------------------------------------------------------------------------------------------	|
-| Decorator 	| Base class for all decorator node types. Supports a single child.                                           	|
-| Delay 	| Executes a timer and then runs the child node once.                          	|
-| Inverter  	| Inverts the final result of the node - `Success` will return `Failure` and `Failure` will return `Success`. 	|
-| Repeater  	| Run the child node a specified amount of times before exiting.                                              	|
-| Succeeder 	| Returns `Running` status if running otherwise returns the `Success` status. Never the `failure` status.     	|
-| Timer     	| Run the child node a specified amount of time in seconds.                                                   	|
-| UntilFail 	| Continues to run the child node until the child returns a status of `Failure`.                              	|
+| [Decorator](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreevisualizer/Samples~/Standard%20Nodes/Decorator.cs) 	| Base class for all decorator node types. Supports a single child.                                           	|
+| [Delay](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreevisualizer/Samples~/Standard%20Nodes/Decorators/Delay.cs) 	| Executes a timer and then runs the child node once.                          	|
+| [Inverter](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreevisualizer/Samples~/Standard%20Nodes/Decorators/Inverter.cs)  	| Inverts the final result of the node - `Success` will return `Failure` and `Failure` will return `Success`. 	|
+| [Repeater](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreevisualizer/Samples~/Standard%20Nodes/Decorators/Repeater.cs)  	| Run the child node a specified amount of times before exiting.                                              	|
+| [Succeeder](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreevisualizer/Samples~/Standard%20Nodes/Decorators/Succeeder.cs) 	| Returns `Running` status if running otherwise returns the `Success` status. Never the `failure` status.     	|
+| [Timer](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreevisualizer/Samples~/Standard%20Nodes/Decorators/Timer.cs)     	| Run the child node a specified amount of time in seconds.                                                   	|
+| [UntilFail](https://github.com/Yecats/UnityBehaviorTreeVisualizer/blob/main/com.wug.behaviortreevisualizer/Samples~/Standard%20Nodes/Decorators/UntilFail.cs) 	| Continues to run the child node until the child returns a status of `Failure`.                              	|
