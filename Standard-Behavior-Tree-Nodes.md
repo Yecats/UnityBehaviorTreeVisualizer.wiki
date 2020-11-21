@@ -1,3 +1,5 @@
+> Want to learn the fundamentals of behavior trees? Check out my tutorial, [Get Started With Behavior Trees in Unity](https://yecats.github.io/2020/11/16/Get-started-with-behavior-trees.html).
+
 The **Standard Nodes** sample project contains a set of standard behavior tree nodes that can be used for your game. You can import it into your project through Package Manager. 
 
 ![](https://github.com/Yecats/UnityBehaviorTreeDebugger/blob/main/Wiki/Images/sample_project_import_standard_nodes.png)
